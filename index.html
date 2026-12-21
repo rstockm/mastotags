@@ -66,20 +66,31 @@
         .site-footer {
             position: fixed;
             bottom: 0;
+            left: 0;
             width: 100%;
-            height: 40px;
-            line-height: 40px;
+            min-height: 40px;
+            padding: 0.3rem 0.5rem;
             background-color: #f5f5f5;
             text-align: center;
             font-size: 0.85rem;
-            left: 0;
             z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
         
         .footer-content {
-            display: inline-block;
-            vertical-align: middle;
-            line-height: normal;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            column-gap: 0.75rem;
+            row-gap: 0.1rem;
+            line-height: 1.35;
+        }
+        
+        .footer-legal {
+            white-space: nowrap;
         }
         
         /* Add some bottom padding to avoid footer overlap */
@@ -233,11 +244,12 @@
     
     <footer class="site-footer">
         <div class="footer-content">
-            <a href="https://github.com/rstockm/mastotags" target="_blank">Host your own Mastotags - check GitHub</a>
-            <span> · </span>
-            <a href="https://rstockm.github.io/impressum/">Impressum</a>
-            <span> · </span>
-            <a href="https://rstockm.github.io/impressum/#datenschutz">Datenschutz</a>
+            <span class="footer-meta"><a href="https://github.com/rstockm/mastotags" target="_blank">Host your own Mastotags - check GitHub</a></span>
+            <span class="footer-legal">
+                <a href="https://rstockm.github.io/impressum/">Impressum</a>
+                <span aria-hidden="true" class="footer-sep">·</span>
+                <a href="https://rstockm.github.io/impressum/#datenschutz">Datenschutz</a>
+            </span>
         </div>
     </footer>
 
